@@ -17,7 +17,7 @@
     "@mux/mux-player-react": "^3.14.1",
     "@mux/mux-uploader-react": "^1.6.1",
     "@supabase/ssr": "^0.12.7",
-    "@supabase/supabase-js": "^2.119.0",
+    "@supabase/supabase-js": "^2.119.2",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
